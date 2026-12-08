@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A sample website concept for Theobroma Bakery and Cake Shop, Manish Nagar, Nagpur.">
+  <title>Theobroma Bakery & Cake Shop | Manish Nagar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Theobroma Bakery home">
+      <span class="brand-mark">T</span>
+      <span><strong>Theobroma</strong><small>BAKERY & CAKE SHOP</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="navLinks">
+      <a href="#home">Home</a><a href="#menu">Our Menu</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="header-order" href="#contact">Order / Enquire</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">FRESHLY BAKED • MADE WITH LOVE</p>
+        <h1>A little sweetness<br><em>for every moment.</em></h1>
+        <p class="intro">Cakes, pastries, cookies and more for your everyday treats and special celebrations.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#menu">Explore the menu</a>
+          <a class="button light" href="#contact">Get in touch</a>
+        </div>
+        <p class="location-note">📍 Manish Nagar, Nagpur</p>
+      </div>
+      <div class="hero-art" role="img" aria-label="Illustration of a celebration cake">
+        <div class="sun"></div><div class="cake cake-top"></div><div class="cake cake-bottom"></div>
+        <div class="cream"></div><div class="berry b1"></div><div class="berry b2"></div><div class="berry b3"></div>
+        <span class="art-caption">BAKED FRESH</span>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="section-heading">
+        <p class="eyebrow">SOMETHING FOR EVERY CRAVING</p>
+        <h2>Take a look at our menu</h2>
+        <p>Here are some popular bakery favourites. Ask the shop for today's availability and prices.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter menu items">
+        <button class="filter active" data-filter="all">All treats</button>
+        <button class="filter" data-filter="cakes">Cakes</button>
+        <button class="filter" data-filter="pastries">Pastries</button>
+        <button class="filter" data-filter="cookies">Cookies & more</button>
+      </div>
+      <div class="menu-grid" id="menuGrid">
+        <article class="menu-card" data-category="cakes"><div class="food-art cake-art">🎂</div><div class="card-content"><span class="tag">CELEBRATIONS</span><h3>Celebration Cakes</h3><p>Make birthdays and special days extra memorable.</p><button class="enquire" data-item="Celebration Cakes">Enquire about this</button></div></article>
+        <article class="menu-card" data-category="cakes"><div class="food-art brownie-art">🍫</div><div class="card-content"><span class="tag">CHOCOLATE LOVE</span><h3>Chocolate Cakes</h3><p>A rich, chocolatey treat for every chocolate fan.</p><button class="enquire" data-item="Chocolate Cakes">Enquire about this</button></div></article>
+        <article class="menu-card" data-category="pastries"><div class="food-art pastry-art">🧁</div><div class="card-content"><span class="tag">SWEET BITES</span><h3>Pastries & Cupcakes</h3><p>Little treats that make tea time better.</p><button class="enquire" data-item="Pastries and Cupcakes">Enquire about this</button></div></article>
+        <article class="menu-card" data-category="cookies"><div class="food-art cookie-art">🍪</div><div class="card-content"><span class="tag">CRUNCHY FAVOURITES</span><h3>Cookies</h3><p>A simple, satisfying snack to enjoy anytime.</p><button class="enquire" data-item="Cookies">Enquire about this</button></div></article>
+        <article class="menu-card" data-category="cookies"><div class="food-art bread-art">🥐</div><div class="card-content"><span class="tag">BAKERY CLASSICS</span><h3>Puffs & Savouries</h3><p>Something savoury when you need a break from sweet.</p><button class="enquire" data-item="Puffs and Savouries">Enquire about this</button></div></article>
+        <article class="menu-card" data-category="pastries"><div class="food-art dessert-art">🍮</div><div class="card-content"><span class="tag">DESSERT TIME</span><h3>Desserts</h3><p>Finish your meal with a little something sweet.</p><button class="enquire" data-item="Desserts">Enquire about this</button></div></article>
+      </div>
+      <p class="menu-disclaimer">Menu items shown are sample categories for this student website project, not a confirmed live product list.</p>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="about-stamp">BAKED<br>WITH<br>CARE ♡</div>
+      <div><p class="eyebrow">A SWEET STOP IN YOUR NEIGHBOURHOOD</p><h2>Made for everyday treats and big celebrations.</h2>
+      <p>This website concept introduces Theobroma Bakery and Cake Shop in Manish Nagar, Nagpur. Visitors can browse sample menu categories, learn about the shop and send an enquiry for a cake or bakery item.</p>
+      <a class="text-link" href="#contact">Have a question? Contact the shop →</a></div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="section-heading"><p class="eyebrow">LET'S MAKE IT A LITTLE SWEETER</p><h2>Send an enquiry</h2><p>Use this sample form to prepare an enquiry. It does not send messages to the shop until connected to a real email or form service.</p></div>
+      <form id="enquiryForm" class="contact-form">
+        <label>Your name<input required name="name" placeholder="Enter your name"></label>
+        <label>Email or phone<input required name="contact" placeholder="How can the shop contact you?"></label>
+        <label>What are you interested in?
+          <select name="interest" id="interest"><option>General enquiry</option><option>Celebration cake</option><option>Pastries and desserts</option><option>Cookies and savouries</option></select>
+        </label>
+        <label>Message<textarea name="message" rows="4" placeholder="Tell us what you are looking for..."></textarea></label>
+        <button class="button primary" type="submit">Prepare my enquiry</button>
+        <p class="form-message" id="formMessage" aria-live="polite"></p>
+      </form>
+      <div class="contact-details"><h3>Visit / Contact</h3><p>📍 Manish Nagar, Nagpur, Maharashtra</p><p>📞 Add the shop's verified phone number here</p><p>🕒 Please confirm current opening hours with the shop.</p><p class="small-note">Business contact details and opening hours should be added only after confirmation from the owner.</p></div>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">T</span><span><strong>Theobroma</strong><small>BAKERY & CAKE SHOP</small></span></a><p>Student website project concept • Manish Nagar, Nagpur</p><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
